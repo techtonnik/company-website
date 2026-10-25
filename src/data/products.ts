@@ -30,9 +30,9 @@ export const featuredProducts: FeaturedProduct[] = [
   },
   {
     name: 'My Own Start',
-    tagline: 'A calm start screen for Samsung TVs',
-    text: 'Smart TVs open on rows of ads and apps nobody uses. My Own Start replaces that with what a household actually watches: their favourite apps as big tiles, the consoles and boxes plugged into the TV, special-day messages next to the date, and a slideshow of their own photos. Everything is set up on the TV, with the remote.',
-    tags: ['Samsung TV', 'Tizen', 'Web app'],
+    tagline: 'A calm start screen for Samsung and Android TVs',
+    text: 'Smart TVs open on rows of ads and apps nobody uses. My Own Start replaces that with what a household actually watches: their favourite apps as big tiles, the consoles and boxes plugged into the TV, special-day messages next to the date, and a slideshow of their own photos. It runs on Samsung (Tizen) and Android TVs, and everything is set up on the TV, with the remote.',
+    tags: ['Samsung Tizen', 'Android TV', 'Web app'],
     logo: '/media/product-my-own-start.png',
     mockup: { desktop: '/mockups/myownstart-tv.jpg', tint: '#3b1f4f', tv: true, alt: 'My Own Start on a TV' },
   },
