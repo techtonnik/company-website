@@ -24,7 +24,11 @@ const demo = (name: string, subject = 'Demo request') => `mailto:${site.email}?s
           <h2 class="h-md">{f.tagline}</h2>
           <p>{f.text}</p>
           <ul class="tags">{f.tags.map((t) => <li>{t}</li>)}</ul>
-          <a class="btn btn-primary" href={demo(f.name, f.request?.subject)}>{f.request?.label ?? 'Request a Demo'}</a>
+          {f.link ? (
+            <a class="btn btn-primary" href={f.link.href} target="_blank" rel="noopener">{f.link.label}</a>
+          ) : (
+            <a class="btn btn-primary" href={demo(f.name, f.request?.subject)}>{f.request?.label ?? 'Request a Demo'}</a>
+          )}
         </div>
       </article>
     ))}

@@ -14,7 +14,7 @@ export type Product = {
 };
 
 // Shown large, with a device mockup, above the grid.
-export type FeaturedProduct = Omit<Product, 'link'> & {
+export type FeaturedProduct = Product & {
   logo: string;
   mockup: { desktop: string; mobile?: string; label?: string; tint: string; tv?: boolean; art?: boolean; alt: string };
 };
@@ -42,7 +42,7 @@ export const featuredProducts: FeaturedProduct[] = [
     text: 'Every night the town dreams, and every night something dreams back. A whip-wielding hunter fights through eight stages in a brand new homebrew game made exclusively for the NES.',
     tags: ['NES game', '6502 assembly', 'PAL'],
     logo: '/media/product-nightmare-hunter.png',
-    request: { label: 'Request the ROM', subject: 'ROM request' },
+    link: { label: 'Get it on itch.io', href: 'https://stevanradovanovic.itch.io/nightmare-hunter' },
     mockup: { desktop: '/mockups/nightmarehunter-cart.jpg', tint: '#2a0f3d', art: true, alt: 'Nightmare Hunter cartridge' },
   },
 ];
