@@ -40,7 +40,7 @@ export const featuredProducts: FeaturedProduct[] = [
     name: 'Nightmare Hunter',
     tagline: 'An original horror platformer for the NES',
     text: 'Every night the town dreams, and every night something dreams back. A whip-wielding hunter fights through eight stages in a brand new homebrew game made exclusively for the NES.',
-    tags: ['NES game', '6502 assembly', 'PAL'],
+    tags: ['NES game', '6502 assembly', 'PAL & NTSC'],
     logo: '/media/product-nightmare-hunter.png',
     link: { label: 'Get it on itch.io', href: 'https://stevanradovanovic.itch.io/nightmare-hunter' },
     mockup: { desktop: '/mockups/nightmarehunter-cart.jpg', tint: '#2a0f3d', art: true, alt: 'Nightmare Hunter cartridge' },
