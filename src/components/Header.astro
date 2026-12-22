@@ -10,6 +10,13 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
   <div class="container bar">
     <a href="/" class="logo" aria-label="Techtonnik home">
       <img src={site.logo} alt="Techtonnik" width="190" height="42" />
+      <!-- Seasonal: Santa hat on the planet "o". Delete this SVG to remove it. -->
+      <svg class="santa-hat" viewBox="0 0 100 80" aria-hidden="true">
+        <path d="M14 62 C 22 34, 42 12, 66 8 C 78 6, 88 14, 90 30 C 84 24, 76 22, 70 26 C 74 38, 80 50, 88 62 Z" fill="#d42a2a" />
+        <path d="M70 26 C 74 38, 80 50, 88 62 L 76 62 C 72 50, 68 38, 70 26 Z" fill="#a81d1d" />
+        <rect x="8" y="56" width="86" height="16" rx="8" fill="#f2f0ea" />
+        <circle cx="90" cy="32" r="9" fill="#f2f0ea" />
+      </svg>
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
       <span class="sr-only">Menu</span>
@@ -34,7 +41,13 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
   }
   .site-header.scrolled, .site-header.open { background: rgba(0, 4, 13, .82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
   .bar { display: flex; align-items: center; justify-content: space-between; height: 84px; }
-  .logo img { width: 190px; height: auto; }
+  .logo { position: relative; display: block; }
+  .logo img { width: 190px; height: auto; display: block; }
+  /* Sized and placed in % of the logo so it tracks the mobile logo size too. */
+  .santa-hat {
+    position: absolute; left: 45.5%; top: -30%; width: 17.5%; height: auto;
+    transform: rotate(-12deg); transform-origin: 50% 90%; pointer-events: none;
+  }
   .nav { display: flex; align-items: center; gap: 32px; }
   .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
   .nav ul a { font-weight: 500; font-size: 1.02rem; transition: color .2s; }
