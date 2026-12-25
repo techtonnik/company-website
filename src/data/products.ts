@@ -46,12 +46,12 @@ export const featuredProducts: FeaturedProduct[] = [
     mockup: { desktop: '/mockups/nightmarehunter-cart.jpg', tint: '#2a0f3d', art: true, alt: 'Nightmare Hunter cartridge' },
   },
   {
-    name: 'HandzFree',
+    name: 'Handwave',
     tagline: 'Browse with your hands and your voice',
     text: 'A Chrome extension that lets you use any website without touching the mouse. Hand tracking and speech recognition both run on your own computer, so nothing the camera or microphone picks up is sent anywhere.',
     tags: ['Chrome extension', 'Hand tracking', 'Voice control'],
-    logo: '/media/product-handzfree.svg',
-    mockup: { desktop: '/mockups/handzfree-browser.jpg', tint: '#5a1531', art: true, alt: 'HandzFree clicking a menu link on a website, next to its panel of gestures and voice commands' },
+    logo: '/media/product-handwave.svg',
+    mockup: { desktop: '/mockups/handwave-browser.jpg', tint: '#5a1531', art: true, alt: 'Handwave clicking a menu link on a website, next to its panel of gestures and voice commands' },
   },
 ];
 
